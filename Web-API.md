@@ -12,7 +12,6 @@
 | warn | Add a warning using name, reason, and license parameters | Steam & Rank | POST |
 | kick | Add a kick using name, reason, and license parameters | Steam & Rank | POST |
 | ban | Add a ban using name, length, reason, and license parameters | Steam & Rank | POST |
-| install | Used during installation | Steam | POST |
 
 <br/>
 
