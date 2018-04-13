@@ -19,6 +19,7 @@
 1. Upload the web files to your web server.
 2. Edit your `config.php` and enter all the appropriate fields.
 3. Setup a Cron job to run `http://yoururl.com/api/cron` every minute.
+4. Create an `installer.lock` file.
 
 <br/>
 
