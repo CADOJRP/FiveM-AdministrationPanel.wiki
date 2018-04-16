@@ -12,3 +12,4 @@
 | createServerButton | Used to create server action buttons |
 | addServerPageContent | Used to add content to server page |
 | addPlayerPageContentEnd | Used to add content at the end of a player information page |
+| addDashboardContent | Add content after statistics but before updates on the dashboard.
