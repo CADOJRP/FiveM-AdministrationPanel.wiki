@@ -9,3 +9,4 @@
 | playerJoined | Called everytime a player joins |
 | navbarButtons | Called at the end of the navbar. Used to add sidebar buttons |
 | footer | Called at the beginning of the footer |
+| createServerButton | Used to create server action buttons |
