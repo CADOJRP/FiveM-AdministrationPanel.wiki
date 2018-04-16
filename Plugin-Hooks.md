@@ -11,6 +11,7 @@
 | header | Called at the end of the header |
 | footer | Called at the beginning of the footer |
 | createServerButton | Used to create server action buttons |
-| addServerPageContent | Used to add content to server page |
+| addServerPageContentBeginning | Used to add content to the top of the server page |
+| addServerPageContentEnd | Used to add content to end of the server page |
 | addPlayerPageContentEnd | Used to add content at the end of a player information page |
 | addDashboardContent | Add content after statistics but before updates on the dashboard.
