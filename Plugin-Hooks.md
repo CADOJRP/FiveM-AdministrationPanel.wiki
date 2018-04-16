@@ -2,3 +2,6 @@
 | --- | --- |
 | userInfoTable | Called at the end of the user details list |
 | chatMessage | Called everytime a chat message is recieved |
+| playerWarned | Called everytime a player is warned |
+| playerKicked | Called everytime a player is kicked |
+| playerBanned | Called everytime a player is banned |
