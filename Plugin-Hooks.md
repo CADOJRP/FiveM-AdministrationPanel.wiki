@@ -8,3 +8,4 @@
 | createRoute | Called at the end of defining routes. Used to add routes |
 | playerJoined | Called everytime a player joins |
 | navbarButtons | Called at the end of the navbar. Used to add sidebar buttons |
+| footer | Called at the beginning of the footer |
