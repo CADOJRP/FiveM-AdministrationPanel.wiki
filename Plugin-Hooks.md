@@ -6,3 +6,4 @@
 | playerKicked | Called everytime a player is kicked |
 | playerBanned | Called everytime a player is banned |
 | createRoute | Called at the end of defining routes. Used to add routes |
+| playerJoined | Called everytime a player joins |
