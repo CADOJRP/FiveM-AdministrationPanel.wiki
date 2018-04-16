@@ -11,3 +11,4 @@
 | footer | Called at the beginning of the footer |
 | createServerButton | Used to create server action buttons |
 | addServerPageContent | Used to add content to server page |
+| addPlayerPageContentEnd | Used to add content at the end of a player information page |
