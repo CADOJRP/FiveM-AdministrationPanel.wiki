@@ -16,3 +16,4 @@
 | addPlayerPageContentEnd | Used to add content at the end of a player information page |
 | addDashboardContent | Add content after statistics but before updates on the dashboard. |
 | cronCalled | Called every minute (when cron job is ran) |
+| playerPageOther | Called on the player page other tab |
