@@ -3,7 +3,7 @@
 | --- | --- | --- |
 | warn | Player ID, Reason | /warn 72 RDM | 
 | kick | Player ID, Reason | /kick 72 RDM | 
-| ban | Player ID, Length, Reason | /warn 72 2d RDM |
+| ban | Player ID, Length, Reason | /ban 72 2d RDM |
 
 ## Ban Lengths 
 | Letter | Unit | Example | 
