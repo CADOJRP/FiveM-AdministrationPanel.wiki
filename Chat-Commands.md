@@ -4,6 +4,7 @@
 | warn | Player ID, Reason | /warn 72 RDM | 
 | kick | Player ID, Reason | /kick 72 RDM | 
 | ban | Player ID, Length, Reason | /ban 72 2d RDM |
+| commend | Player ID, Reason | /commend 72 Good Roleplay |
 
 ## Ban Lengths 
 | Letter | Unit | Example | 
